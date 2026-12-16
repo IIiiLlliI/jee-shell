@@ -1,0 +1,9 @@
+[
+    {
+        "label": "Build & Run C++ (current file)",
+        "command": "g++ -std=c++17 -Wall -g -o \"$ZED_DIRNAME/$ZED_STEM\" \"$ZED_FILE\" \"$ZED_DIRNAME/launch.cpp\" \"$ZED_DIRNAME/command.cpp\" \"$ZED_DIRNAME/redirect.cpp\" && \"$ZED_DIRNAME/$ZED_STEM\"",
+        "use_new_terminal": false,
+        "allow_concurrent_runs": false,
+        "reveal": "always"
+    }
+]
